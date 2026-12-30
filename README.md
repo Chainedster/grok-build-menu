@@ -4,6 +4,8 @@ I got tired of clicking **Show more options** every time I wanted to open a fold
 
 Right-click a folder or empty space inside one and choose **Open with Grok Build**. It shows up in the main Explorer menu alongside **Open in Terminal**.
 
+![Windows 11 right-click menu showing Open with Grok Build above Open in Terminal](assets/explorer-menu.jpg)
+
 ## What you need
 
 - Windows 11 x64 and an administrator account.
